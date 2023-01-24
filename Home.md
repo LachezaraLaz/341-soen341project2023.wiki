@@ -8,10 +8,14 @@
 2. [Megan] Update the readme.md to show the description / objective / core features of the project
 3. [Everyone] Document your meeting at the wiki page (recommended) of your repo or under the issues. (at least one meeting)
 4. Create/document high-level user stories for 4 core features
-5.  Finish the tasks before the DDL and create some issues (a few sub userstory of core features/story cards) under the milestone of the next sprint 
+5.  Finish the tasks before the DDL and create some issues (a few sub user story of core features/story cards) under the milestone of the next sprint 
 (you can still commit after the DDL if the changes you do are beyond the requirement of this sprint)
-
-
+6. Meaningful commits description
+   - Most of the commit messages are meaningful and correctly describe the commit
+7. commits referenced with issue numbers
+   - Have at least one commit referenced with an issue
+8. Do pull requests & review them.
+9. Assign some pull request / issue to members to work on them & everyone should participate in the contributions (i.e., we are able to see the contribution somewhere in your repo)
 
 - User stories (4 core features):
 - 
