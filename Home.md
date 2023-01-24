@@ -1,6 +1,12 @@
 # Welcome to the 341-soen341project2023 wiki!
 
-## Meeting 1 (January 24th, 2023)
+## Meeting 1 (January 24th, 2023) ~1hr
+### Meeting summary:
+- sprint 1 tasks were assigned to all team members
+- brainstorming about possible languages/technologies to be used in the project
+- compiled questions to ask the project coordinator
+- tech to be used in the project will be confirmed in Meeting 2
+
 ### Distribution of Parts for Sprint 1
 _Based on the Grading excel files for sprint 1:_
 1. **[Lachezara]** Update the readme.md to show: 
@@ -33,7 +39,7 @@ _Based on the Grading excel files for sprint 1:_
 ### Additional Notes
 - discord being used as the means for communication and sending important documents to the team.
 - questions to ask the project coordinator have been noted outside of the meeting minutes -> Inas will reach out
-- tentative deadline to get assigned sprint 1 tasks done: Jan 30 - Jan 31
+- tentative deadline to get assigned sprint 1 tasks done: **Jan 30 - Jan 31**
 
 ## Meeting 2
 
