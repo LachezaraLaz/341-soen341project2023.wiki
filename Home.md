@@ -8,8 +8,8 @@ _Based on the Grading excel files for sprint 1:_
    - what languages & techniques do you plan to use (if haven't decided, then write sth like TBD)
 2. [Megan] Update the readme.md to show the description / objective / core features of the project
 3. [Everyone] Document your meeting at the wiki page (recommended) of your repo or under the issues. (at least one meeting)
-4. [] Create/document high-level user stories for 4 core features
-5. [] Finish the tasks before the DDL and create some issues (a few sub user story of core features/story cards) under the milestone of the next sprint 
+4. [Lache, Sahana, Inas, Suha] Create/document high-level user stories for 4 core features
+5. [Lache, Sahana, Inas, Suha] Finish the tasks before the DDL and create some issues (a few sub user story of core features/story cards) under the milestone of the next sprint 
 (you can still commit after the DDL if the changes you do are beyond the requirement of this sprint)
 6. [EVERYONE] Meaningful commits description
    - Most of the commit messages are meaningful and correctly describe the commit
