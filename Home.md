@@ -2,29 +2,29 @@
 
 ## Meeting 1 (January 24th, 2023)
 ### Distribution of Parts for Sprint 1
+_Based on the Grading excel files for sprint 1:_
 1. [Lachezara] Update the readme.md to show: 
    - the info of your team members (real name and GitHub user name, role/Strengths of the member in the project)
    - what languages & techniques do you plan to use (if haven't decided, then write sth like TBD)
 2. [Megan] Update the readme.md to show the description / objective / core features of the project
 3. [Everyone] Document your meeting at the wiki page (recommended) of your repo or under the issues. (at least one meeting)
-4. Create/document high-level user stories for 4 core features
-5. Finish the tasks before the DDL and create some issues (a few sub user story of core features/story cards) under the milestone of the next sprint 
+4. [] Create/document high-level user stories for 4 core features
+5. [] Finish the tasks before the DDL and create some issues (a few sub user story of core features/story cards) under the milestone of the next sprint 
 (you can still commit after the DDL if the changes you do are beyond the requirement of this sprint)
-6. Meaningful commits description
+6. [EVERYONE] Meaningful commits description
    - Most of the commit messages are meaningful and correctly describe the commit
-7. commits referenced with issue numbers
+7. [EVERYONE] commits referenced with issue numbers
    - Have at least one commit referenced with an issue
-8. Do pull requests & review them.
-9. Assign some pull request / issue to members to work on them & everyone should participate in the contributions (i.e., we are able to see the contribution somewhere in your repo)
-
-- User stories (4 core features):
-- 
+8. [EVERYONE] Do pull requests & review them.
+9. [EVERYONE] Assign some pull request / issue to members to work on them & everyone should participate in the contributions (i.e., we are able to see the contribution somewhere in your repo)
+ 
 ### Types of users
 - employers
 - students
 - other candidates
 - admin 
-### BrainstormingLanguages to be used:
+
+### Brainstorming - Languages to be used:
 - ideas:
   - Python - might be easier to use/learn in a short period of time
   - C# - might be harder to learn in the semester
