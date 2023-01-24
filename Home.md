@@ -2,7 +2,13 @@
 
 ## Meeting 1 (January 24th, 2023)
 ### Distribution of Parts for Sprint 1
+- User stories (4 core features):
 - 
+### Types of users
+- employers
+- students
+- other candidates
+- admin 
 
 ## Meeting 2
 
