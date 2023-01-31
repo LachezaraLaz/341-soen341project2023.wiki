@@ -42,7 +42,31 @@ _Based on the Grading excel files for sprint 1:_
 - tentative deadline to get assigned sprint 1 tasks done: **Jan 30 - Jan 31**
 
 ## Meeting 2
-
+### Meeting summary:
+- finalized everyone's role in the project
+- discussed the uses of git in the project
+- going through the last tasks required for sprint 1
+### Everyone's roles
+- Megan: Full-Stack Developer, Technical Lead
+- Inas: Business Analyst, Full-Stack Developer
+- Sahana: UI/UX Designer, Frontend Designer
+- Suha: QA Lead, Backend Developer
+- Lachezara: Project Manager, Full-Stack Developer
+### Things to do:
+- create pull request for the `ReadME.md` -> Megan
+- assign user stories to team members
+- discuss the organization/format of the project
+- create more meaningful commits when doing readme.me commits
+### Brainstorming
+- login function (frontend/backend)
+- email notification (backend component)
+-------
+- creating a commit while doing pull request
+- assigning issue numbers to commits/pull requests
+### Questions
+- scope of a commit for the project
+  - project guidelines: does everyone one have to do a commit
+- creating a commit while doing pull request
 ## Meeting 3
 
 ## Meeting 4
