@@ -68,5 +68,22 @@ _Based on the Grading excel files for sprint 1:_
   - project guidelines: does everyone one have to do a commit
 - creating a commit while doing pull request
 ## Meeting 3
+### Features focused on
+The features that the group will work on is:
+- Feature 2: Adding and manage postings to the System by the Employers
+- Feature 4: Creating and Managing Student Profile 
+### Page breakdown
+- Feature 2:
+  - dashboard page that all postings that employer made
+  - new/edit posting page
+- Feature 4: 
+  - login page with a link signup
+  - signup page 
+  - profile page with edit button that leads you to edit profile
+  - edit profile page 
+### Brainstorming
+- Backend: Python, mySQL
+- Frontend: HTML, CSS, JavaScript, React? 
+
 
 ## Meeting 4
