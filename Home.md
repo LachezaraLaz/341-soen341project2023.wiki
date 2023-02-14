@@ -87,5 +87,56 @@ _Here are the HTML pages that need to be created for the features prioritized in
 - Frontend: HTML, CSS, JavaScript, React? 
 
 
-## Meeting 4
-## Meeting 4
+## Meeting 4 (February 14, 2023)
+### Summary of Meeting
+- discussed general attributes to appear on the page
+- decided on a database
+- showing of frontend design of feature 2
+### Potential Company Name/Logo
+Name suggestion:
+- LinkedOut
+Further discussions later - to be decided for the end of the week
+### Database 
+We will be using the built-in databased on Python, SQLite. Structurally similar to SQL and we would need to create at least 5 tables:
+- all login info 
+- job postings
+- candidate user profiles
+### Attributes on chosen features
+**Feature 2: Job Posting Management**
+_dashboard page_
+- each posting would be a row of a table
+  -> job name
+  -> company of employment
+  -> job description
+  -> qualifications
+  -> work location (hybrid, online or in person)
+  -> salary
+  -> person of contact
+  -> creation date
+_page for accepting/editing job posting info_
+- form will have the following fields:
+  -> job name
+  -> company of employment
+  -> job description
+  -> qualifications
+  -> work location (hybrid, online or in person)
+  -> salary
+  -> person of contact
+  -> creation date
+**Feature 4 - Profile creation**
+_profile section_
+- profile pic
+- contact info (email)
+- portfolio link
+- bio
+- job history
+- skills
+- edit button
+_signup section:_
+- full name
+- email
+- password
+- user type (candidate or employee)
+
+## Meeting 5
+## Meeting 6
