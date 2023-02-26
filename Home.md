@@ -138,5 +138,28 @@ _signup section:_
 - password
 - user type (candidate or employee)
 
-## Meeting 5
+## Meeting 5 (2023-02-26)
+### Additional 3 features
+- search bar
+- add tags to job postings
+- filter by tags<br>
+Inas will be messaging the project coordinator to get approval of the additional features
+### Next planned meeting
+Tuesday at 7pm
+### Tasks to do:
+- Story points
+- User story -> task breakdowns
+- Issues for sprint 3
+- Acceptance test to be started
+### Flask reminders:
+- HTML pages should be stored in a folder called "template"
+- CSS file should be stored in "static"
+### Tasks done in this meeting:
+- Story points have been assigned to user stories
+### Backend tasks:
+- Login (user authentication)
+- Signup (add data to database table)
+- Create profile (uses userProfiles, WorkExperiences)
+- Employer Dashboard (uses LoginInfo, JobPostings)
+
 ## Meeting 6
