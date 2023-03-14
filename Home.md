@@ -155,11 +155,37 @@ Tuesday at 7pm
 - HTML pages should be stored in a folder called "template"
 - CSS file should be stored in "static"
 ### Tasks done in this meeting:
-- Story points have been assigned to user stories
+- Story points dhave been assigned to user stories
 ### Backend tasks:
 - Login (user authentication)
 - Signup (add data to database table)
 - Create profile (uses userProfiles, WorkExperiences)
 - Employer Dashboard (uses LoginInfo, JobPostings)
 
-## Meeting 6
+## Meeting 6 (2023-03-12)
+### Pages to implement
+- 2 Admin Pages
+- 1 Employer Candidate Page (see candidates and select one for interview)
+- 1 Notification Page (+ Database table for notifs + add notif icon to header
+- 1 Brose Postings Page
+
+### Page Distribution Backend:
+- 2 Admin Pages (1 for User Profiles and 1 for Postings) [2 Admin Funcs; User Profiles + Postings; CRUD] <-- Inas
+- 1 Employer Candidates Page (see candidates and select, new col in database for selected candidate) [2 Backend Funcs; See Candidate + Select Candidate] <-- Suha (tentative)
+- 1 Notification Page (+ Database table for notifs + add notif icon to header) [1 Backend Func; Show Notifications] <-- Lache 
+- 1 Browse Postings Page (2 version: Employer w/ CRUD; User w/ View Details) [2 Backend Func; 1 for Employer w/ CRUD + 1 for User w/ View Details] <- Suha
+- 1 Job Posting Info (for Candidate) [1 Backend Func; Display Info + Apply (Post)] <-- Lache
+
+### Page Distribution Frontend:
+- megan -> Admin Pages, Edit Job Posting page (employer)
+- sahana -> View job posting (candidate), description page (candidate), Application page (candidate), notification page
+
+### Problems:
+- Core #4 resume doesnt load from profile.
+
+### Database Additions (megan):
+- 1 New Notifications Table (1 notifKey, 1 userID, 1 message, 1 dateSent (if date obj exists in Python))
+- 1 New Job Applicants Table
+- 1 New column in Job Postings for 'selectedCandidate'
+
+## Meeting 7
