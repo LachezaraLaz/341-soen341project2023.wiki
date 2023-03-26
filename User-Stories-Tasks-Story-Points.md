@@ -1,8 +1,6 @@
 #4 User Story - Student - Upload Resume (2 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/43) = Upload Resume #43
 
-#43
-
 #5 User Story - Student - Browse for Job offers (4 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/80) = View job postings #80
 > - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/82) = JobDescription.html #82
@@ -28,30 +26,30 @@
 
 #9 User Story - Student - Login (6 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/42) = Confirming password #42
-> - Task 2 = Seeing password #44
-> - Task 3 = Create login page #33
-> - Task 4 = Backend functionality for Login page #60
-> - Task 5 = Frontend Login page using html and css #59
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/44) = Seeing password #44
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/33) = Create login page #33
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/60) = Backend functionality for Login page #60
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/59) = Frontend Login page using html and css #59
 
 #10 User Story - Student - Login (3 Story Points)
-> - Task 1 = Task - all the necessary information stored in database for notification #97
-> - Task 2 = Task - Backend button apply from jobDescription to be functional #96
-> - Task 3 = Notification page #83
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/97) = Task - all the necessary information stored in database for notification #97
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/96) = Task - Backend button apply from jobDescription to be functional #96
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/83) = Notification page #83
 
 #16 User Story - Admin - Drop down menu for profile
 
 #19 User Story - Employer - Login (6 Story Points)
-> - Task 1 = Create login page #33
-> - Task 2 = Frontend login page using html and css #59
-> - Task 3 = Backend functionality for login page #60
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/33) = Create login page #33
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/59) = Frontend login page using html and css #59
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/60) = Backend functionality for login page #60
 
 #20 User Story - Employer - Register (4 Story Points)
-> - Task 1 = Establish data flow for signup #53
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/53) = Establish data flow for signup #53
 
 #21 User Story - Admin - Admin access pages (8 Story Points)
-> - Task 1 = Frontend admin display edit, delete job postings #101
-> - Task 2 = Backend admin display, delete, edit job postings #100
-> - Task 3 = Backend admin display, edit, delete and add users #99
-> - Task 4 = Admin - Job dashboard - Edit postings #93
-> - Task 5 = Frontend admin - view, edit, add, delete users #91
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/101) = Frontend admin display edit, delete job postings #101
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/100) = Backend admin display, delete, edit job postings #100
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/99) = Backend admin display, edit, delete and add users #99
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/93) = Admin - Job dashboard - Edit postings #93
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/91) = Frontend admin - view, edit, add, delete users #91
 
