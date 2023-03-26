@@ -1,3 +1,5 @@
+Our story points are on a relative scale of 1 to 10 based on their complexity.
+
 #4 User Story - Student - Upload Resume (2 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/43) = Upload Resume #43
 
