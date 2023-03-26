@@ -2,30 +2,30 @@
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/43) = Upload Resume #43
 
 #5 User Story - Student - Browse for Job offers (4 Story Points)
-> - Task 1 = View job postings #80
-> - Task 2 = JobDescription.html #82
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/80) = View job postings #80
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/82) = JobDescription.html #82
 
 #6 User Story - Student - Apply for a job posting (6 Story Points)
-> - Task 1 = Backend button apply from jobDescription to be functional #96
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/96) = Backend button apply from jobDescription to be functional #96
 
 #7 User Story - Student - Create a profile (8 Story Points)
-> - Task 1 = Backend functionality for Edit Profile Page #66
-> - Task 2 = Frontend edit Profile Page using html and css #65
-> - Task 3 = Backend functionality for Profile page #64
-> - Task 4 = Frontend Profile page using html and css #63
-> - Task 5 = Upload Resume #43
-> - Task 6 = When editing and changing inputs, must be saved #41
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/66) = Backend functionality for Edit Profile Page #66
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/65) = Frontend edit Profile Page using html and css #65
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/64) = Backend functionality for Profile page #64
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/63) = Frontend Profile page using html and css #63
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/43) = Upload Resume #43
+> - [Task 6](https://github.com/LachezaraLaz/341-soen341project2023/issues/41) = When editing and changing inputs, must be saved #41
 
 #8 User Story - Student - Create an account (4 Story Points)
-> - Task 1 = Confirming password #42
-> - Task 2 = Seeing password #44
-> - Task 3 = Establish data flow for sign Up #53
-> - Task 4 = Save signup information to database #55
-> - Task 5 = Frontend Signup page using html and css #61
-> - Task 6 = Check if user already exists when signing up #68
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/42) = Confirming password #42
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/44) = Seeing password #44
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/53) = Establish data flow for sign Up #53
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/55) = Save signup information to database #55
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/61) = Frontend Signup page using html and css #61
+> - [Task 6](https://github.com/LachezaraLaz/341-soen341project2023/issues/68) = Check if user already exists when signing up #68
 
 #9 User Story - Student - Login (6 Story Points)
-> - Task 1 = Confirming password #42
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/42) = Confirming password #42
 > - Task 2 = Seeing password #44
 > - Task 3 = Create login page #33
 > - Task 4 = Backend functionality for Login page #60
