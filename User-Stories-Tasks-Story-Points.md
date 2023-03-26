@@ -1,6 +1,6 @@
 #4 User Story - Student - Upload Resume (2 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/43) = Upload Resume #43
-#43
+
 #5 User Story - Student - Browse for Job offers (4 Story Points)
 > - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/80) = View job postings #80
 > - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/82) = JobDescription.html #82
