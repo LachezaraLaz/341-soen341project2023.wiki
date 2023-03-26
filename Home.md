@@ -1,4 +1,4 @@
-# Welcome to the 341-soen341project2023 wiki!
+# Meeting Minutes
 
 ## Meeting 1 (January 24th, 2023) ~1hr
 ### Meeting summary:
