@@ -188,4 +188,31 @@ Tuesday at 7pm
 - 1 New Job Applicants Table
 - 1 New column in Job Postings for 'selectedCandidate'
 
-## Meeting 7
+## Meeting 7 (2023-03-31)
+
+-test automation/ acceptance test -(sahana)
+-tags: remote, hybrid, in person, full time, part time, internship
+
+Frontend:
+-submit feedback page for student and employer
+-view feedback page for admin
+-feedback button in footer
+-fixing footer on every page
+-for admin, view feedback in navbar
+-add and edit job posting pages should have tags
+-added column for tag for employer job dashboard
+-added info for tag in candidate view job posting (lache)
+-added info for tag in view job description (lache)
+
+-Bug- profile page navbar icons dont work 
+-Bug- fixing search inputs on view jobs page 
+
+Backend: 
+-Searching by name (js) (meg)
+-add function from apply to job applicant table (Lache)
+-test website in every way and give errors and create bugs (lache)
+-create table database for feedback 
+-add column in job posting table for tags
+-implement backend for feedback (suha)
+-implementing tags for job posting (lache)
+
