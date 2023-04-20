@@ -55,3 +55,39 @@ Our story points are on a relative scale of 1 to 10 based on their complexity.
 > - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/93) = Admin - Job dashboard - Edit postings #93
 > - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/91) = Frontend admin - view, edit, add, delete users #91
 
+[#15] User Story - Admin - Feedback Center (4 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/140)
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/152)
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/153)
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/154)
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/155)
+> - [Task 6](https://github.com/LachezaraLaz/341-soen341project2023/issues/157)
+
+[#138] User Story - Employer - Adding tags to job posting (6 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/143)
+
+[#10] User Story - Student - Notification Page (4 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/83)
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/96)
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/97)
+
+[#46] User Story - Employer - Dashboard Page (5 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/57)
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/58)
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/87)
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/103)
+> - [Task 5](https://github.com/LachezaraLaz/341-soen341project2023/issues/104)
+> - [Task 6](https://github.com/LachezaraLaz/341-soen341project2023/issues/106)
+
+
+[#84] User Story - Employer - Selecting a Candidate (7 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/109)
+> - [Task 2](https://github.com/LachezaraLaz/341-soen341project2023/issues/119)
+> - [Task 3](https://github.com/LachezaraLaz/341-soen341project2023/issues/120)
+> - [Task 4](https://github.com/LachezaraLaz/341-soen341project2023/issues/145)
+
+[#136] User Story - Student - Search by title (6 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/142)
+
+[#160] User Story - Welcome Pages (4 Story Points)
+> - [Task 1](https://github.com/LachezaraLaz/341-soen341project2023/issues/161)
